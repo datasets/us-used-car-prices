@@ -1,7 +1,7 @@
 {
   "name": "us-used-car-prices",
   "title": "US used-car and truck price index",
-  "description": "Monthly BLS consumer price indexes for used cars and trucks, seasonally adjusted and unadjusted, plus unadjusted annual percentage changes. December 1952–October 2026; 1982–84=100. Frozen FRED distribution snapshot checked against primary BLS observations.",
+  "description": "Monthly BLS consumer price indexes for used cars and trucks, seasonally adjusted and unadjusted, plus unadjusted annual percentage changes. December 1952–October 2026; 1982–84=100. By October 2026 the index was about 17% below its February 2022 peak.",
   "status": "structured",
   "licenses": [
     {
