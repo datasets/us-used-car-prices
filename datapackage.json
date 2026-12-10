@@ -1,7 +1,7 @@
 {
   "name": "us-used-car-prices",
-  "title": "US used-car and truck price index",
-  "description": "Monthly BLS consumer price indexes for used cars and trucks, seasonally adjusted and unadjusted, plus unadjusted annual percentage changes. December 1952–October 2026; 1982–84=100. By October 2026 the index was about 17% below its February 2022 peak.",
+  "title": "US used-car prices",
+  "description": "Monthly US consumer price index for used cars and trucks, 1952 to October 2026, from the Bureau of Labor Statistics. By October 2026 the index was about 17% below its February 2022 peak.",
   "status": "structured",
   "licenses": [
     {
@@ -74,7 +74,7 @@
   "views": [
     {
       "name": "used-car-index",
-      "title": "Used cars and trucks: seasonally adjusted price index",
+      "title": "Used-car prices jumped in 2021 and have only partly come back",
       "description": "Monthly BLS CPI-U, US city average. A relative price index, not dollars per vehicle.",
       "resourceName": "monthly",
       "specType": "plot",
