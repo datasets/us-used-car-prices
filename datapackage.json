@@ -1,0 +1,136 @@
+{
+  "name": "us-used-car-prices",
+  "title": "US used-car and truck price index",
+  "description": "Monthly BLS consumer price indexes for used cars and trucks, seasonally adjusted and unadjusted, plus unadjusted annual percentage changes. December 1952–October 2026; 1982–84=100. Frozen FRED distribution snapshot checked against primary BLS observations.",
+  "status": "structured",
+  "licenses": [
+    {
+      "name": "US-PD",
+      "title": "BLS public-domain United States government data",
+      "path": "https://www.bls.gov/bls/linksite.htm"
+    }
+  ],
+  "sources": [
+    {
+      "title": "BLS used cars and trucks CPI methodology",
+      "path": "https://www.bls.gov/cpi/factsheets/used-cars-and-trucks.htm"
+    },
+    {
+      "title": "BLS seasonally adjusted series CUSR0000SETA02",
+      "path": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUSR0000SETA02?startyear=2017&endyear=2026"
+    },
+    {
+      "title": "BLS unadjusted series CUUR0000SETA02",
+      "path": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SETA02?startyear=2017&endyear=2026"
+    },
+    {
+      "title": "FRED distribution of both BLS index series",
+      "path": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUSR0000SETA02,CUUR0000SETA02"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-10"
+  },
+  "resources": [
+    {
+      "name": "monthly",
+      "path": "data/monthly.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Calendar month, represented as its first day; December 1952–October 2026."
+          },
+          {
+            "name": "index_sa",
+            "type": "number",
+            "description": "BLS CPI-U used cars and trucks, US city average, seasonally adjusted; CUSR0000SETA02, 1982–84=100. Original source precision preserved. Missing December 1952. Not a dollar transaction price."
+          },
+          {
+            "name": "index_nsa",
+            "type": "number",
+            "description": "BLS CPI-U used cars and trucks, US city average, not seasonally adjusted; CUUR0000SETA02, 1982–84=100. Original precision preserved. Missing March, June, July, August, October and November 1968."
+          },
+          {
+            "name": "nsa_year_over_year_percent",
+            "type": "number",
+            "description": "100 × (index_nsa for this month / index_nsa for the identical month one calendar year earlier − 1). Empty where either observation is unavailable. Derived from NSA, not SA; no interpolation."
+          }
+        ],
+        "primaryKey": [
+          "date"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "used-car-index",
+      "title": "Used cars and trucks: seasonally adjusted price index",
+      "description": "Monthly BLS CPI-U, US city average. A relative price index, not dollars per vehicle.",
+      "resourceName": "monthly",
+      "specType": "plot",
+      "spec": {
+        "dateFields": [
+          "date"
+        ],
+        "height": 380,
+        "marginLeft": 70,
+        "x": {
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "label": "Index (1982–84 = 100)"
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "date",
+            "y": "index_sa",
+            "stroke": "#111827",
+            "tip": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "annual-price-change",
+      "title": "Annual change in used-car and truck prices",
+      "description": "Calculated from the unadjusted index using exact calendar-year lags. Gaps remain missing.",
+      "resourceName": "monthly",
+      "specType": "plot",
+      "spec": {
+        "dateFields": [
+          "date"
+        ],
+        "height": 380,
+        "marginLeft": 70,
+        "x": {
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "label": "Change from same month a year earlier (%)"
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "date",
+            "y": "nsa_year_over_year_percent",
+            "stroke": "#111827",
+            "tip": true
+          }
+        ]
+      }
+    }
+  ]
+}

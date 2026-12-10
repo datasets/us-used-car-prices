@@ -1,0 +1,12 @@
+{
+  "source": "archive/fred-both.csv",
+  "method": "Python csv.DictReader and decimal.Decimal, independent of Node build",
+  "peak_sa_date": "2022-02-01",
+  "peak_sa": "216.876",
+  "latest_date": "2026-10-01",
+  "latest_sa": "179.946",
+  "latest_change_from_sa_peak_percent": "-17.02816355890001659934709235",
+  "peak_nsa_yoy_date": "2021-06-01",
+  "peak_nsa_yoy_percent": "45.23974728846364532739290800",
+  "latest_nsa_yoy_percent": "-3.312972689637466437029984700"
+}

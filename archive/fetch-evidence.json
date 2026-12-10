@@ -1,0 +1,23 @@
+[
+  {
+    "file": "bls-sa.json",
+    "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUSR0000SETA02?startyear=2017&endyear=2026",
+    "bytes": 10633,
+    "sha256": "7c79945c8f6384278270e2b8a49eb96a8249067edb11b909be992838e117d989",
+    "retrieved": "2026-12-10"
+  },
+  {
+    "file": "fred-both.csv",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CUSR0000SETA02,CUUR0000SETA02",
+    "bytes": 23218,
+    "sha256": "c18f52d949e6e0a9d48703b3f2a764d074fcbd5c31bd5c2609fed0234987fe0e",
+    "retrieved": "2026-12-10"
+  },
+  {
+    "file": "bls-nsa.json",
+    "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/CUUR0000SETA02?startyear=2017&endyear=2026",
+    "bytes": 10634,
+    "sha256": "ac3e6b01a21aa7ff2c9a97f8e33592e199db285349866212313afca222156a2b",
+    "retrieved": "2026-12-10"
+  }
+]
