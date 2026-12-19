@@ -1,4 +1,4 @@
-Monthly US consumer price indexes for used cars and trucks, December 1952–October 2026. The 887-row dataset contains seasonally adjusted and unadjusted BLS CPI-U series, distributed by FRED, plus annual percentage changes calculated from the unadjusted series. Both indexes use 1982–84 = 100.
+US used-car prices in October 2026 were about 17% below their February 2022 peak, after rising 45% in the year to 2021-06, the fastest on record. Monthly US consumer price indexes for used cars and trucks, December 1952–October 2026. The 887-row dataset contains seasonally adjusted and unadjusted BLS CPI-U series, distributed by FRED, plus annual percentage changes calculated from the unadjusted series. Both indexes use 1982–84 = 100.
 
 ## What stands out
 
