@@ -1,7 +1,7 @@
 {
   "name": "us-used-car-prices",
   "title": "US used-car prices",
-  "description": "US used-car prices in October 2026 were about 17% below their February 2022 peak, after rising 45% in the year to 2021-06, the fastest on record. Monthly US consumer price index for used cars and trucks, 1952 to October 2026, from the Bureau of Labor Statistics.",
+  "description": "US used-car prices in October 2026 were about 17% below their February 2022 peak (seasonally adjusted), after rising 45% in the year to June 2021, the fastest since the series began in 1953. Monthly US consumer price index for used cars and trucks, 1952 to October 2026, from the Bureau of Labor Statistics.",
   "status": "structured",
   "licenses": [
     {
@@ -75,7 +75,7 @@
     {
       "name": "used-car-index",
       "title": "Used-car prices jumped in 2021 and have only partly come back",
-      "description": "Monthly BLS CPI-U, US city average. A relative price index, not dollars per vehicle.",
+      "description": "Monthly BLS CPI-U, US city average, seasonally adjusted. A relative price index, not dollars per vehicle.",
       "resourceName": "monthly",
       "specType": "plot",
       "spec": {
