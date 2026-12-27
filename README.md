@@ -4,6 +4,10 @@ US used-car prices in October 2026 were about 17% below their February 2022 peak
 
 The seasonally adjusted index was about 17% below its February 2022 peak by October 2026, falling from roughly 217 to 180. Annual price growth measured with the unadjusted index peaked at about 45% in June 2021; in October 2026, that index was about 3.3% below a year earlier.
 
+## Stories from this data
+
+- [Why can't you find a cheap used car any more?](https://datahub.io/blog/used-car-prices): American shoppers can see that the cheap ones have gone. Yet set against other prices, the official figures say used cars have hardly ever been cheaper. How can both be true?
+
 ## Data and method
 
 [Download the monthly CSV](https://datahub.io/core/us-used-car-prices/_r/-/data/monthly.csv).
